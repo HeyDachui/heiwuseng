@@ -1,6 +1,6 @@
 # 黑武僧过滤器 · 规则、皮肤、翻译
 
-《流放之路2》过滤器工具「POE2 正则搜索 · 过滤器」用的规则、皮肤、界面翻译，全部放在 [`data/`](data/README.md)，按 **CC BY-NC-SA 4.0** 开放：能用、能改、能转发；要署名；不能拿去卖；改了也要同样公开。协议见 [`data/LICENSE.md`](data/LICENSE.md)。
+《流放之路2》「POE2 正则搜索」工具里过滤器页用的规则、皮肤、界面翻译，全部放在 [`data/`](data/README.md)，按 **CC BY-NC-SA 4.0** 开放：能用、能改、能转发；要署名；不能拿去卖；改了也要同样公开。协议见 [`data/LICENSE.md`](data/LICENSE.md)。
 
 工具打开后会自己来这个仓库看有没有新的规则、皮肤、翻译，有就下载、检查，合格了才换上；拉不到就照用工具自带的。工具程序本身（过滤器引擎、桌面程序、界面）、声音包、图片没有开放。
 
@@ -10,8 +10,8 @@
 
 ---
 
-# Black Monk Filter · Rules, Skins, Translations
+# HWS Loot Filter · Rules, Skins, Translations
 
-The rules, skins and interface translations used by the "POE2 Regex Search · Filter" tool for Path of Exile 2 live in [`data/`](data/README.en.md), licensed under **CC BY-NC-SA 4.0** (see [`data/LICENSE.md`](data/LICENSE.md)). The tool checks this repository for new versions and falls back to its bundled data if it can't reach it. The tool itself, sound packs and images are not open.
+The rules, skins and interface translations behind the loot filter page of the "POE2 Filter Regex" tool for Path of Exile 2 live in [`data/`](data/README.en.md), licensed under **CC BY-NC-SA 4.0** (see [`data/LICENSE.md`](data/LICENSE.md)). The tool checks this repository for new versions and falls back to its bundled data if it can't reach it. The tool itself, sound packs and images are not open.
 
 Feedback and pull requests are welcome: see [`data/CONTRIBUTING.en.md`](data/CONTRIBUTING.en.md).
