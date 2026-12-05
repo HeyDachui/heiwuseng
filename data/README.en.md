@@ -1,4 +1,4 @@
-# HWS Loot Filter · Open Data
+# Little Black Monk Filter · Open Data
 
 [中文](README.md)
 
